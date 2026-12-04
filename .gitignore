@@ -32,3 +32,13 @@ backend/test_long_question.py
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local databases and document status
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/document_status.json
+
+# Python test and cache artifacts
+.pytest_cache/
+.mypy_cache/

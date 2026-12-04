@@ -32,12 +32,6 @@ app.include_router(
     chat_router,
     prefix="/api/v1",
     tags=["AI Chat"],
-)
-
-app.include_router(
-    chat_router,
-    prefix="/api/v1",
-    tags=["AI Chat"],
     dependencies=[Depends(get_current_user)],
 )
 
